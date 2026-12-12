@@ -42,7 +42,8 @@ Clone the repository:
 
 Bash
 
-git clone https://github.com/your-username/diabetes-ai-tracker.git
+git clone https://github.com/Md999999/Diabetes-Health-Tracker.git
+cd "Diabetes-Health-Tracker/Diabetis Predictor"
 Install dependencies:
 
 Bash
